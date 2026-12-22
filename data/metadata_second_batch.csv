@@ -1,0 +1,4 @@
+medicine_id,medicine_name,manufacturer,ema_pdf_url,pdf_file_name
+3,axura,Merz Pharmaceuticals GmbH,https://www.ema.europa.eu/en/documents/product-information/axura-epar-product-information_en.pdf,axura_106.pdf
+4,brinavess,Correvio,https://www.ema.europa.eu/en/documents/product-information/brinavess-epar-product-information_en.pdf,brinavess_158.pdf
+5,bronchitol,Pharmaxis Europe Limited,https://www.ema.europa.eu/en/documents/product-information/bronchitol-epar-product-information_en.pdf,bronchitol_164.pdf

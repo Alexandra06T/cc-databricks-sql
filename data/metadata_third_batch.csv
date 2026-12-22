@@ -1,0 +1,5 @@
+medicine_id,medicine_name,manufacturer,ema_pdf_url,pdf_file_name
+6,buvidal,Camurus AB,https://www.ema.europa.eu/en/documents/product-information/buvidal-epar-product-information_en.pdf,buvidal_169.pdf
+7,circadin,RAD Neurim Pharmaceuticals EEC SARL,https://www.ema.europa.eu/en/documents/product-information/circadin-epar-product-information_en.pdf,circadin_219.pdf
+8,grasustek,Juta Pharma GmbH,https://www.ema.europa.eu/en/documents/product-information/grasustek-epar-product-information_en.pdf,grasustek_484.pdf
+9,helicobacter-test-infaiINFAI,Institut f\u00fcr biomedizinische Analytik NMR-Imaging GmbH,https://www.ema.europa.eu/en/documents/product-information/helicobacter-test-infai-epar-product-information_en.pdf,helicobacter_test_infai_490.pdf

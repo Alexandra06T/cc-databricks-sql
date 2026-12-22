@@ -1,0 +1,4 @@
+medicine_id,medicine_name,manufacturer,ema_pdf_url,pdf_file_name
+0,actrapid,Novo Nordisk A/S,https://www.ema.europa.eu/en/documents/product-information/actrapid-epar-product-information_en.pdf,actrapid_17.pdf
+1,adrovance,N.V. Organon,https://www.ema.europa.eu/en/documents/product-information/adrovance-epar-product-information_en.pdf,adrovance_24.pdf
+2,avzivi,FGK Representative Service GmbH,https://www.ema.europa.eu/en/documents/product-information/avzivi-epar-product-information_en.pdf,avzivi_102.pdf
